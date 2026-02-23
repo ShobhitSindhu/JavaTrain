@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+<<<<<<< HEAD
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/untitled/pom.xml" />
+        <option value="$PROJECT_DIR$/20thFeb26/pom.xml" />
+        <option value="$PROJECT_DIR$/20thFeb_2/pom.xml" />
+        <option value="$PROJECT_DIR$/JAVA_Backend/pom.xml" />
+        <option value="$PROJECT_DIR$/JAVA_Backend1/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-boot-jwt/pom.xml" />
+        <option value="$PROJECT_DIR$/JAVA_Backend_18thFeb26/pom.xml" />
+      </list>
+    </option>
+  </component>
+=======
+>>>>>>> 7fc9241a65098ee8124b3decdff9d5188a9406e6
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
